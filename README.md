@@ -1,0 +1,2 @@
+# lushh
+Privacy Policy
